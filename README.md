@@ -1,4 +1,4 @@
-# Mithran-diff
+# mithran-diff
 
 ![Mithran-diff repository image](assets/repository-image.png)
 
