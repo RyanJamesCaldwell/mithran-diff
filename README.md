@@ -4,7 +4,14 @@ A fan-made grey wizard custom pet for Codex, originally Gandalf-inspired.
 
 Mithran-diff is a custom animated Codex pet packaged as a `pet.json` manifest plus a `spritesheet.webp` atlas.
 
+![Mithran-diff pet preview](assets/preview.png)
+
+<details>
+<summary>View full animation contact sheet</summary>
+
 ![Mithran-diff contact sheet](qa/contact-sheet.png)
+
+</details>
 
 This repo contains the installable pet package, a visual QA contact sheet, and the base prompt used to create the pet.
 
@@ -30,6 +37,7 @@ Then restart or refresh Codex so it picks up the custom pet.
 
 - `pet/pet.json` - Codex pet manifest.
 - `pet/spritesheet.webp` - Final 1536x1872 pet atlas.
+- `assets/preview.png` - Small preview image for README display.
 - `qa/contact-sheet.png` - Visual review sheet for all animation rows.
 - `source/prompts/base-pet.md` - Base prompt used to create the pet's canonical look.
 
