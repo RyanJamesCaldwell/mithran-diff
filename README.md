@@ -38,6 +38,7 @@ Then restart or refresh Codex so it picks up the custom pet.
 - `pet/pet.json` - Codex pet manifest.
 - `pet/spritesheet.webp` - Final 1536x1872 pet atlas.
 - `assets/preview.png` - Small preview image for README display.
+- `assets/repository-image.png` - Wide repository/social preview image.
 - `qa/contact-sheet.png` - Visual review sheet for all animation rows.
 - `source/prompts/base-pet.md` - Base prompt used to create the pet's canonical look.
 
